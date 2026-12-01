@@ -1,0 +1,17 @@
+=== vizinhanca ate distancia 1 ===  Z13 x Z32: O=5, S=1
+  mesma chave      media S 0.285  P(O>=5) 0.82473  P(S>=1) 0.226323  P(ambos) 0.210505
+  chave diferente  media S 0.069  P(O>=5) 0.56412  P(S>=1) 0.066493  P(ambos) 0.047504
+  fator de Bayes mesma/diferente: por S 3.4, por O e S 4.4
+  permutacao da ordem: P(S>=1) = 0.087899
+
+=== vizinhanca ate distancia 2 ===  Z13 x Z32: O=5, S=3
+  mesma chave      media S 0.732  P(O>=5) 0.82475  P(S>=3) 0.056385  P(ambos) 0.055954
+  chave diferente  media S 0.219  P(O>=5) 0.56342  P(S>=3) 0.001445  P(ambos) 0.001344
+  fator de Bayes mesma/diferente: por S 39.0, por O e S 41.6
+  permutacao da ordem: P(S>=3) = 0.002654
+
+=== vizinhanca ate distancia 3 ===  Z13 x Z32: O=5, S=4
+  mesma chave      media S 1.264  P(O>=5) 0.82496  P(S>=4) 0.069926  P(ambos) 0.069679
+  chave diferente  media S 0.542  P(O>=5) 0.56318  P(S>=4) 0.005209  P(ambos) 0.005096
+  fator de Bayes mesma/diferente: por S 13.4, por O e S 13.7
+  permutacao da ordem: P(S>=4) = 0.002716

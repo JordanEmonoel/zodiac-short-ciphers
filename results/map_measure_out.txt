@@ -1,0 +1,42 @@
+todos os 8 pontos: norte verdadeiro girado +4.88 graus (horario) na imagem; leste +5.18; 17.71 px/milha (N 17.82, L 17.60); residuo medio 7.7 px, max 16.8 px
+   Monte Diablo (pico)                residuo   2.6 px  (0.15 mi)
+   Golden Gate, ponta sul             residuo  10.3 px  (0.58 mi)
+   Golden Gate, ponta norte           residuo   5.3 px  (0.30 mi)
+   Ponte Richmond-San Rafael, meio    residuo   2.2 px  (0.13 mi)
+   Ponte Carquinez                    residuo   4.3 px  (0.24 mi)
+   Ilha Yerba Buena (Bay Bridge)      residuo   5.1 px  (0.29 mi)
+   Ponte Dumbarton, meio              residuo  14.7 px  (0.83 mi)
+   Ponte San Mateo, meio              residuo  16.8 px  (0.95 mi)
+deixa-um-de-fora: norte +3.45 a +5.59 graus; px/milha 17.58 a 17.81
+so confianca media/alta: norte +3.97 graus; 17.72 px/milha
+
+braco 0 (vertical) da cruz: +2.55 +- 0.15 graus horario na imagem -> em relacao ao norte verdadeiro -2.33 graus (faixa deixa-um-de-fora -3.04 a -0.90)
+braco 3 (horizontal): +0.25 graus -> em relacao ao leste verdadeiro -4.93 graus
+raio do circulo (linha central): 36.8 px = 2.08 milhas no chao = 0.324 polegada de papel (a 6,4 mi/pol)  [px/milha 17.58-17.81]
+raio externo (+ meia espessura 2.5 px): 39.3 px = 2.22 milhas no chao = 0.346 polegada de papel (a 6,4 mi/pol)  [px/milha 17.58-17.81]
+raio interno: 34.3 px = 1.93 milhas no chao = 0.302 polegada de papel (a 6,4 mi/pol)  [px/milha 17.58-17.81]
+braco 0 (cima, ate a ponta da seta): 78 px = 4.39 mi = 0.686 pol
+braco 6 (baixo): 105 px = 5.94 mi = 0.928 pol
+braco 9 (esquerda): 79 px = 4.45 mi = 0.695 pol
+braco 3 (direita): 68 px = 3.85 mi = 0.602 pol
+centro da cruz vs pico impresso: 0.06 mi; centro do circulo vs pico: 0.27 mi
+
+barra de escala impressa: 19.44 px por milha-do-mapa; geografia real: 17.71 px/milha -> a barra exagera +9.8%
+se a barra tem o tamanho certo no papel: 124.4 px por polegada de papel -> escala real = 1 pol : 7.02 milhas (impresso: 6,4)
+conferencia: Monte Diablo -> Golden Gate sul = 30.8 mi pela geografia, 28.1 mi pela barra (real ~31.1)
+raio do circulo em polegadas de papel (pela barra): 0.295 (interno 0.275, externo 0.316)
+braco 0 (cima, ate a ponta da seta): 0.63 pol de papel
+braco 6 (baixo): 0.85 pol de papel
+braco 9 (esquerda): 0.63 pol de papel
+braco 3 (direita): 0.55 pol de papel
+4 rad / 5 pol [6,4 mi/pol, norte verdadeiro (como os sites fazem)]: 32.0 mi, rumo 246.1 -> 37.6936, -122.4513
+4 rad / 5 pol [escala real do papel, norte verdadeiro]: 35.1 mi, rumo 246.1 -> 37.6752, -122.5038
+4 rad / 5 pol [escala real do papel, 'norte' = topo do papel]: 35.1 mi, rumo 241.2 -> 37.6364, -122.4794
+
+=== Conferencia com o tamanho fisico (foto do mapa inteiro com regua, zodiackillerfacts.com "Phillips 66 Map - FRONT large.jpg", 2535x1498; medido no navegador, sem baixar) ===
+regua: riscos de polegada em x = 1113, 1189, 1265, 1341, 1418, 1493, 1569, 1644, 1719 ... -> 75.6 px por polegada (perto do recorte: 75.7)
+barra de escala do recorte (0 a 8 milhas): x 1177 a ~1270 = ~93 px = 1.23 +- 0.03 pol  (o texto promete 8/6.4 = 1.25 pol) -> a barra tem o tamanho certo no papel
+largura do recorte entre as molduras: x 1153.5 a 1663 = 509.5 px = 6.74 pol
+  previsto se a barra esta certa no papel: 6.87 pol; previsto se o conteudo estivesse a 6.4 mi/pol: 7.54 pol -> bate com a barra (2%), nao com 6.4 (11%)
+escala real do conteudo do mapa: 48.3 milhas reais na largura / 6.74 pol = 7.2 mi por polegada de papel (pela barra: 7.0). Impresso: "approx 6.4".
+ressalvas: a foto e de outro exemplar (do fotografo), presumivelmente a mesma edicao; perspectiva e papel nao totalmente plano dao erro de ~2-3%.

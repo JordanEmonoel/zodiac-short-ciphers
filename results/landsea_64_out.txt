@@ -1,0 +1,89 @@
+=== peso de frase: uniforme (escala 6.4 mi/pol) ===
+[norte verdadeiro + declinacao]
+   tudo:            3149 significados; efetivos prior   1788 -> com a cifra    836
+   no papel:         922; efetivos prior    519 -> com a cifra    275
+   no papel+terra:   806; efetivos prior    452 -> com a cifra    242
+   bits: papel 1.78 + terra 0.20 + cifra 0.90 = 2.88
+   a cifra prefere terra? fracao em terra (dentro do papel): prior 87.7% -> posterior 82.7% (fator 0.94)
+       5.59% (prior  0.70%)   2.200 rad  0.500 pol (  3.2 mi) -> 37.845, -121.879  [px 746,370]
+       2.70% (prior  0.14%)   4.000 rad  5.200 pol ( 33.3 mi) -> 37.686, -122.473  [px 159,514]
+       2.52% (prior  0.08%)   6.600 rad  0.250 pol (  1.6 mi) -> 37.901, -121.897  [px 734,300]
+       1.50% (prior  0.18%)   2.800 rad  0.500 pol (  3.2 mi) -> 37.835, -121.911  [px 714,378]
+       1.50% (prior  0.58%)   5.000 rad  2.200 pol ( 14.1 mi) -> 37.994, -122.130  [px 520,167]
+       1.47% (prior  0.48%)  10.000 rad  2.500 pol ( 16.0 mi) -> 37.732, -122.139  [px 485,485]
+       1.32% (prior  0.44%)   6.000 rad  2.500 pol ( 16.0 mi) -> 38.113, -121.911  [px 744,40]
+       1.29% (prior  1.36%)   8.000 rad  1.100 pol (  7.0 mi) -> 37.838, -121.797  [px 824,384]
+[topo do papel como norte + declinacao]
+   tudo:            3149 significados; efetivos prior   1788 -> com a cifra    836
+   no papel:         928; efetivos prior    523 -> com a cifra    279
+   no papel+terra:   797; efetivos prior    446 -> com a cifra    241
+   bits: papel 1.77 + terra 0.23 + cifra 0.88 = 2.89
+   a cifra prefere terra? fracao em terra (dentro do papel): prior 85.3% -> posterior 82.7% (fator 0.97)
+       5.52% (prior  0.72%)   2.200 rad  0.500 pol (  3.2 mi) -> 37.845, -121.879  [px 750,367]
+       2.67% (prior  0.14%)   4.000 rad  5.200 pol ( 33.3 mi) -> 37.686, -122.473  [px 178,561]
+       2.49% (prior  0.08%)   6.600 rad  0.250 pol (  1.6 mi) -> 37.901, -121.897  [px 733,299]
+       1.48% (prior  0.18%)   2.800 rad  0.500 pol (  3.2 mi) -> 37.835, -121.911  [px 719,378]
+       1.48% (prior  0.59%)   5.000 rad  2.200 pol ( 14.1 mi) -> 37.994, -122.130  [px 508,185]
+       1.45% (prior  0.49%)  10.000 rad  2.500 pol ( 16.0 mi) -> 37.732, -122.139  [px 500,504]
+       1.31% (prior  0.45%)   6.000 rad  2.500 pol ( 16.0 mi) -> 38.113, -121.911  [px 720,38]
+       1.27% (prior  1.39%)   8.000 rad  1.100 pol (  7.0 mi) -> 37.838, -121.797  [px 829,375]
+
+=== peso de frase: quadrigramas (escala 6.4 mi/pol) ===
+[norte verdadeiro + declinacao]
+   tudo:            3149 significados; efetivos prior     12 -> com a cifra      5
+   no papel:         922; efetivos prior      5 -> com a cifra      5
+   no papel+terra:   806; efetivos prior      5 -> com a cifra      4
+   bits: papel 1.20 + terra 0.05 + cifra 0.30 = 1.55
+   a cifra prefere terra? fracao em terra (dentro do papel): prior 99.2% -> posterior 85.1% (fator 0.86)
+      52.72% (prior 21.40%)   8.000 rad  1.250 pol (  8.0 mi) -> 37.832, -121.781  [px 839,393]
+      21.62% (prior  4.19%)   7.000 rad  1.250 pol (  8.0 mi) -> 37.943, -121.790  [px 842,257]
+      14.97% (prior 25.56%)   9.000 rad  4.100 pol ( 26.2 mi) -> 37.505, -121.852  [px 737,786]
+       2.98% (prior  0.31%)   5.000 rad  1.100 pol (  7.0 mi) -> 37.938, -122.022  [px 618,245]
+       2.87% (prior 34.73%)   8.000 rad  1.100 pol (  7.0 mi) -> 37.838, -121.797  [px 824,384]
+       1.02% (prior  0.06%)   9.000 rad  4.000 pol ( 25.6 mi) -> 37.514, -121.853  [px 737,775]
+       0.87% (prior  0.27%)   5.000 rad  3.125 pol ( 20.0 mi) -> 38.041, -122.221  [px 438,102]
+       0.63% (prior  0.27%)   8.000 rad  1.000 pol (  6.4 mi) -> 37.842, -121.808  [px 814,379]
+[topo do papel como norte + declinacao]
+   tudo:            3149 significados; efetivos prior     12 -> com a cifra      5
+   no papel:         928; efetivos prior      5 -> com a cifra      5
+   no papel+terra:   797; efetivos prior      5 -> com a cifra      4
+   bits: papel 1.19 + terra 0.05 + cifra 0.30 = 1.55
+   a cifra prefere terra? fracao em terra (dentro do papel): prior 99.2% -> posterior 84.9% (fator 0.86)
+      52.71% (prior 21.40%)   8.000 rad  1.250 pol (  8.0 mi) -> 37.832, -121.781  [px 844,382]
+      21.62% (prior  4.19%)   7.000 rad  1.250 pol (  8.0 mi) -> 37.943, -121.790  [px 836,247]
+      14.97% (prior 25.56%)   9.000 rad  4.100 pol ( 26.2 mi) -> 37.505, -121.852  [px 776,783]
+       2.98% (prior  0.31%)   5.000 rad  1.100 pol (  7.0 mi) -> 37.938, -122.022  [px 612,253]
+       2.87% (prior 34.73%)   8.000 rad  1.100 pol (  7.0 mi) -> 37.838, -121.797  [px 829,375]
+       1.02% (prior  0.06%)   9.000 rad  4.000 pol ( 25.6 mi) -> 37.514, -121.853  [px 775,771]
+       0.87% (prior  0.27%)   5.000 rad  3.125 pol ( 20.0 mi) -> 38.041, -122.221  [px 421,127]
+       0.63% (prior  0.27%)   8.000 rad  1.000 pol (  6.4 mi) -> 37.842, -121.808  [px 819,370]
+
+=== peso de frase: qwen (escala 6.4 mi/pol) ===
+[norte verdadeiro + declinacao]
+   tudo:            3149 significados; efetivos prior     19 -> com a cifra     15
+   no papel:         922; efetivos prior      7 -> com a cifra      6
+   no papel+terra:   806; efetivos prior      6 -> com a cifra      6
+   bits: papel 1.47 + terra 0.31 + cifra 0.01 = 1.78
+   a cifra prefere terra? fracao em terra (dentro do papel): prior 92.3% -> posterior 96.1% (fator 1.04)
+      47.90% (prior 23.84%)   3.250 rad  2.000 pol ( 12.8 mi) -> 37.711, -122.006  [px 610,522]
+      21.81% (prior 47.12%)  10.000 rad  5.750 pol ( 36.8 mi) -> 37.538, -122.431  [px 184,698]
+       8.17% (prior  8.90%)   2.200 rad  1.300 pol (  8.3 mi) -> 37.785, -121.822  [px 795,447]
+       5.36% (prior  0.95%)  10.000 rad  3.200 pol ( 20.5 mi) -> 37.690, -122.202  [px 420,531]
+       4.22% (prior  1.89%)   0.000 rad  1.300 pol (  8.3 mi) -> 37.997, -121.870  [px 771,185]
+       3.61% (prior  5.57%)  10.000 rad  1.250 pol (  8.0 mi) -> 37.807, -122.026  [px 601,404]
+       2.88% (prior  1.15%)   2.200 rad  1.700 pol ( 10.9 mi) -> 37.756, -121.794  [px 819,485]
+       2.48% (prior  2.64%)   2.200 rad  1.800 pol ( 11.5 mi) -> 37.748, -121.787  [px 825,494]
+[topo do papel como norte + declinacao]
+   tudo:            3149 significados; efetivos prior     19 -> com a cifra     15
+   no papel:         928; efetivos prior      7 -> com a cifra      6
+   no papel+terra:   797; efetivos prior      5 -> com a cifra      5
+   bits: papel 1.44 + terra 0.38 + cifra 0.12 = 1.94
+   a cifra prefere terra? fracao em terra (dentro do papel): prior 91.2% -> posterior 91.2% (fator 1.00)
+      50.45% (prior 24.04%)   3.250 rad  2.000 pol ( 12.8 mi) -> 37.711, -122.006  [px 627,530]
+      22.97% (prior 47.52%)  10.000 rad  5.750 pol ( 36.8 mi) -> 37.538, -122.431  [px 218,742]
+       8.61% (prior  8.98%)   2.200 rad  1.300 pol (  8.3 mi) -> 37.785, -121.822  [px 805,439]
+       4.45% (prior  1.91%)   0.000 rad  1.300 pol (  8.3 mi) -> 37.997, -121.870  [px 759,181]
+       3.81% (prior  5.61%)  10.000 rad  1.250 pol (  8.0 mi) -> 37.807, -122.026  [px 608,413]
+       3.04% (prior  1.16%)   2.200 rad  1.700 pol ( 10.9 mi) -> 37.756, -121.794  [px 832,476]
+       2.62% (prior  2.66%)   2.200 rad  1.800 pol ( 11.5 mi) -> 37.748, -121.787  [px 839,485]
+       0.68% (prior  0.77%)   1.100 rad  0.250 pol (  1.6 mi) -> 37.886, -121.885  [px 744,317]

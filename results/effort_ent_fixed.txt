@@ -1,0 +1,21 @@
+objetivo=ent w=1 t0=15
+   L esforco  acerto  sucesso  gap medio  gap>0   (S=63, 10 cifras)
+  32   curto      5%       0%      110.9  10/10
+  32   medio      5%       0%      137.7  10/10
+  32   longo     11%       0%      144.3  10/10
+ 100   curto      9%       0%      124.6  10/10
+ 100   medio      8%       0%      198.0  10/10
+ 100   longo     11%       0%      221.7  10/10
+ 200   curto     16%       0%      -56.3   1/10
+ 200   medio     45%      10%      114.2   8/10
+ 200   longo     43%      10%      133.4   9/10
+ 340   curto     51%      10%     -437.6   1/10
+ 340   medio     97%     100%       47.1   9/10
+ 340   longo     97%     100%       47.1   9/10
+
+=== Z32 real (32 simbolos, 29 distintos) ===
+score de textos verdadeiros de 32 letras (sinteticos): mediana 401.6, max 445.8
+  curto  melhor score   534.0  ADBEFORMINGLYOUTHECONTHEWASVERYD  OUNGLEYSTOFTHERWASVERANDCOMINGBU  SWOULDTHEREANDFININGOFTHESMARCYW
+  medio  melhor score   552.8  CEOFTHINKINGTHEWASPROVERYCOULDBE  FALLYOURSTHECOMPANDTHINGOFTHERWA  LIZABETHCOMPRESTANDYOURSELFINGWI
+  longo  melhor score   558.9  RMINGTHEWASINTHECOULDBEFOREVERYM  DMANWHICHINGTHEWASVERYOULDBEFORM  TYOFTHERSANDTHEWASCOULDBETHINGMY
+  top-5 em comum entre medio e longo: 0

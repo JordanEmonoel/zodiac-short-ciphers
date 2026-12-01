@@ -1,0 +1,25 @@
+pares (rad, pol) na gramatica: 3,333
+
+=== radianos no sentido horario a partir do norte magnetico ===
+  Lake Herman Road (dez/1968)                           5.28 rad  3.01 pol  frases  3,212  encaixam 1
+  Blue Rock Springs (jul/1969)                          5.25 rad  3.61 pol  frases  4,451  encaixam 2
+  Lake Berryessa (set/1969)                             5.63 rad  8.04 pol  frases  3,972  encaixam 0
+  Presidio Heights, Washington & Cherry (out/1969)      4.21 rad  4.72 pol  frases  4,327  encaixam 2
+  Rodovia 132, sequestro de Kathleen Johns (mar/1970)   1.71 rad  6.15 pol  frases  6,986  encaixam 2
+  Delegacia Ingleside (Grinell)                         4.06 rad  4.83 pol  frases  3,910  encaixam 2
+  ataques: 7 encaixes em 22,948 frases; 4 de 5 lugares com >=1 encaixe
+  girados ao acaso: encaixes media 7.4 (p95 13); lugares com encaixe media 3.3
+  p-valor encaixes: 0.567   p-valor lugares: 0.430
+  poder: se um dos 5 for o lugar certo (+1 encaixe), chance de dar p<0,05: 5.8%
+
+=== radianos no sentido anti-horario a partir do norte magnetico ===
+  Lake Herman Road (dez/1968)                           1.00 rad  3.01 pol  frases  3,642  encaixam 0
+  Blue Rock Springs (jul/1969)                          1.03 rad  3.61 pol  frases  4,838  encaixam 1
+  Lake Berryessa (set/1969)                             0.65 rad  8.04 pol  frases 10,204  encaixam 1
+  Presidio Heights, Washington & Cherry (out/1969)      2.08 rad  4.72 pol  frases  5,503  encaixam 0
+  Rodovia 132, sequestro de Kathleen Johns (mar/1970)   4.57 rad  6.15 pol  frases  5,824  encaixam 3
+  Delegacia Ingleside (Grinell)                         2.22 rad  4.83 pol  frases  4,804  encaixam 1
+  ataques: 5 encaixes em 30,011 frases; 3 de 5 lugares com >=1 encaixe
+  girados ao acaso: encaixes media 7.4 (p95 13); lugares com encaixe media 3.3
+  p-valor encaixes: 0.857   p-valor lugares: 0.807
+  poder: se um dos 5 for o lugar certo (+1 encaixe), chance de dar p<0,05: 6.1%

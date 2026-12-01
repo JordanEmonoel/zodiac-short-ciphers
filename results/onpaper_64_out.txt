@@ -1,0 +1,53 @@
+=== peso de frase: uniforme (escala 6.4 mi/pol) ===
+[norte verdadeiro + declinacao] dentro do papel: 922 de 3149 significados; prior 28.6% -> posterior 31.5% (fator da cifra para 'dentro do papel' 1.10)
+   so no papel: efetivos prior 519 -> posterior 275 (0.92 bits); o filtro sozinho corta 1.78 bits de significados
+       4.62% (prior  0.61%)   2.200 rad  0.500 pol (  3.2 mi) -> 37.845, -121.879
+       2.23% (prior  0.12%)   4.000 rad  5.200 pol ( 33.3 mi) -> 37.686, -122.473
+       2.23% (prior  0.12%)   5.000 rad  4.200 pol ( 26.9 mi) -> 38.096, -122.326
+       2.08% (prior  0.07%)   6.600 rad  0.250 pol (  1.6 mi) -> 37.901, -121.897
+       1.24% (prior  0.16%)   2.800 rad  0.500 pol (  3.2 mi) -> 37.835, -121.911
+       1.24% (prior  0.51%)   5.000 rad  2.200 pol ( 14.1 mi) -> 37.994, -122.130
+[topo do papel como norte + declinacao] dentro do papel: 928 de 3149 significados; prior 28.7% -> posterior 31.9% (fator da cifra para 'dentro do papel' 1.11)
+   so no papel: efetivos prior 523 -> posterior 279 (0.91 bits); o filtro sozinho corta 1.77 bits de significados
+       4.57% (prior  0.61%)   2.200 rad  0.500 pol (  3.2 mi) -> 37.845, -121.879
+       2.20% (prior  0.12%)   4.000 rad  5.200 pol ( 33.3 mi) -> 37.686, -122.473
+       2.20% (prior  0.12%)   5.000 rad  4.200 pol ( 26.9 mi) -> 38.096, -122.326
+       2.06% (prior  0.07%)   6.600 rad  0.250 pol (  1.6 mi) -> 37.901, -121.897
+       1.23% (prior  0.16%)   2.800 rad  0.500 pol (  3.2 mi) -> 37.835, -121.911
+       1.22% (prior  0.51%)   5.000 rad  2.200 pol ( 14.1 mi) -> 37.994, -122.130
+
+=== peso de frase: quadrigramas (escala 6.4 mi/pol) ===
+[norte verdadeiro + declinacao] dentro do papel: 922 de 3149 significados; prior 22.3% -> posterior 7.6% (fator da cifra para 'dentro do papel' 0.34)
+   so no papel: efetivos prior 5 -> posterior 5 (0.05 bits); o filtro sozinho corta 1.20 bits de significados
+      44.85% (prior 21.23%)   8.000 rad  1.250 pol (  8.0 mi) -> 37.832, -121.781
+      18.39% (prior  4.15%)   7.000 rad  1.250 pol (  8.0 mi) -> 37.943, -121.790
+      14.87% (prior  0.79%)   5.000 rad  4.100 pol ( 26.2 mi) -> 38.091, -122.317
+      12.74% (prior 25.36%)   9.000 rad  4.100 pol ( 26.2 mi) -> 37.505, -121.852
+       2.54% (prior  0.30%)   5.000 rad  1.100 pol (  7.0 mi) -> 37.938, -122.022
+       2.44% (prior 34.45%)   8.000 rad  1.100 pol (  7.0 mi) -> 37.838, -121.797
+[topo do papel como norte + declinacao] dentro do papel: 928 de 3149 significados; prior 22.3% -> posterior 7.6% (fator da cifra para 'dentro do papel' 0.34)
+   so no papel: efetivos prior 5 -> posterior 5 (0.03 bits); o filtro sozinho corta 1.19 bits de significados
+      44.74% (prior 21.23%)   8.000 rad  1.250 pol (  8.0 mi) -> 37.832, -121.781
+      18.35% (prior  4.15%)   7.000 rad  1.250 pol (  8.0 mi) -> 37.943, -121.790
+      14.83% (prior  0.79%)   5.000 rad  4.100 pol ( 26.2 mi) -> 38.091, -122.317
+      12.71% (prior 25.35%)   9.000 rad  4.100 pol ( 26.2 mi) -> 37.505, -121.852
+       2.53% (prior  0.30%)   5.000 rad  1.100 pol (  7.0 mi) -> 37.938, -122.022
+       2.44% (prior 34.44%)   8.000 rad  1.100 pol (  7.0 mi) -> 37.838, -121.797
+
+=== peso de frase: qwen (escala 6.4 mi/pol) ===
+[norte verdadeiro + declinacao] dentro do papel: 922 de 3149 significados; prior 38.6% -> posterior 70.7% (fator da cifra para 'dentro do papel' 1.83)
+   so no papel: efetivos prior 7 -> posterior 6 (0.09 bits); o filtro sozinho corta 1.47 bits de significados
+      46.02% (prior 22.00%)   3.250 rad  2.000 pol ( 12.8 mi) -> 37.711, -122.006
+      20.96% (prior 43.49%)  10.000 rad  5.750 pol ( 36.8 mi) -> 37.538, -122.431
+       7.85% (prior  8.22%)   2.200 rad  1.300 pol (  8.3 mi) -> 37.785, -121.822
+       5.15% (prior  0.88%)  10.000 rad  3.200 pol ( 20.5 mi) -> 37.690, -122.202
+       4.06% (prior  1.75%)   0.000 rad  1.300 pol (  8.3 mi) -> 37.997, -121.870
+       3.47% (prior  5.14%)  10.000 rad  1.250 pol (  8.0 mi) -> 37.807, -122.026
+[topo do papel como norte + declinacao] dentro do papel: 928 de 3149 significados; prior 38.8% -> posterior 70.7% (fator da cifra para 'dentro do papel' 1.82)
+   so no papel: efetivos prior 7 -> posterior 6 (0.11 bits); o filtro sozinho corta 1.44 bits de significados
+      46.02% (prior 21.92%)   3.250 rad  2.000 pol ( 12.8 mi) -> 37.711, -122.006
+      20.96% (prior 43.33%)  10.000 rad  5.750 pol ( 36.8 mi) -> 37.538, -122.431
+       7.85% (prior  8.19%)   2.200 rad  1.300 pol (  8.3 mi) -> 37.785, -121.822
+       5.15% (prior  0.88%)  10.000 rad  3.200 pol ( 20.5 mi) -> 37.690, -122.202
+       4.06% (prior  1.74%)   0.000 rad  1.300 pol (  8.3 mi) -> 37.997, -121.870
+       3.47% (prior  5.12%)  10.000 rad  1.250 pol (  8.0 mi) -> 37.807, -122.026

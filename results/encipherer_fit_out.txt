@@ -1,0 +1,9 @@
+Z408 (ordem escrita): erro e = 8/408 = 0.020; transicoes (letras com >=2 homofonos) 295: mesmo simbolo 14 (4.7%), sucessor 221 (74.9%)
+   posterior: c = 0.65 +- 0.03, s = 0.00 +- 0.00
+Z340 (ordem escrita): erro e = 0/340 = 0.000; transicoes (letras com >=2 homofonos) 258: mesmo simbolo 22 (8.5%), sucessor 134 (51.9%)
+   posterior: c = 0.36 +- 0.04, s = 0.00 +- 0.00
+Z340 (ordem de leitura, so referencia): erro e = 0/340 = 0.000; transicoes (letras com >=2 homofonos) 258: mesmo simbolo 52 (20.2%), sucessor 106 (41.1%)
+   posterior: c = 0.24 +- 0.04, s = 0.02 +- 0.03
+mix pontos (c, s) gravados: 14
+408 pontos (c, s) gravados: 5
+340 pontos (c, s) gravados: 9

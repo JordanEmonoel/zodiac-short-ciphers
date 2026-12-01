@@ -1,0 +1,75 @@
+=== Z32 real: 24769 frases candidatas ===
+
+--- peso de frase: uniforme ---
+frases efetivas: prior 24769 -> posterior 4410 (2.49 bits); lista de 90%: 5973 frases
+significados 3151 ; efetivos: prior 687 -> posterior 153 (2.17 bits); lista de 90%: 710 significados
+ top frases (posterior | prior):
+    0.830% |  0.004%  ABOUTPIINCHESPINWESTFROMAANGLERB
+    0.514% |  0.004%  FOLLOWYOURMAPWHICHSTATESAFIXEDNO
+    0.455% |  0.004%  ONCEUPONATIMEPANDORASBOXHOLDAFIN
+    0.440% |  0.004%  PLOTACROSSHATCHONMTDIABLOPURELYL
+    0.420% |  0.004%  PLACEYOURMEALYEARSNUMBERNPIESIGL
+    0.410% |  0.004%  SPORTVILLEISAVECTORRADIANSOUTHNP
+    0.378% |  0.004%  GOTOTHEPARKONHALLOWEENANDGRAVETO
+    0.370% |  0.004%  APATHYSHOULDNYIELDANANGLEACROSSP
+ top significados (posterior | prior) -> lat, lon:
+   34.835% | 19.331%  (frases livres sem direcao/distancia legiveis)
+    1.271% |  0.174%   0.500 rad   2.200 pol ( 15.6 mi) -> 38.040, -121.709
+    0.950% |  0.141%   2.200 rad   0.500 pol (  3.5 mi) -> 37.841, -121.875
+    0.522% |  0.117%  12.000 rad   6.600 pol ( 46.9 mi) -> 38.536, -122.145 | como relogio 38.531, -121.664
+    0.487% |  0.036%   0.500 rad   5.200 pol ( 36.9 mi) -> 38.256, -121.430
+    0.482% |  0.081%   6.600 rad  12.000 pol ( 85.2 mi) -> 38.892, -121.016
+    0.459% |  0.028%   5.000 rad   4.200 pol ( 29.8 mi) -> 38.119, -122.371 | como relogio 37.461, -121.790
+    0.459% |  0.028%   4.000 rad   5.200 pol ( 36.9 mi) -> 37.665, -122.534 | como relogio 37.491, -121.451
+    0.446% |  0.081%   2.200 rad   5.000 pol ( 35.5 mi) -> 37.471, -121.521
+    0.428% |  0.016%   6.600 rad   0.250 pol (  1.8 mi) -> 37.903, -121.895
+
+--- peso de frase: quadrigramas ---
+frases efetivas: prior 3 -> posterior 3 (0.24 bits); lista de 90%: 3 frases
+significados 3151 ; efetivos: prior 1 -> posterior 1 (-0.00 bits); lista de 90%: 1 significados
+ top frases (posterior | prior):
+   69.045% | 45.966%  ALLTHATISTOBEACCOMPLISHEDANDTHEL
+   14.183% | 42.790%  SETTHECOMPASSESTOTHEINVERSEOFTHE
+   13.782% |  3.259%  HEADNORTHEASTONFORTHEMONTHEREOFE
+    1.958% |  5.037%  FINDTHEFIRSTTHELINEATTHERFIRSTRI
+    0.486% |  0.459%  THISCOMPASSISONTHEFRONTOFTHEMUCH
+    0.146% |  0.237%  THETHINGISATAINTERSECTIONTHATISH
+    0.130% |  2.018%  ENTERTHEPOINTTHATISREPRESENTEDIN
+    0.100% |  0.189%  THATTHETIMEOFHISINDENTERSTIMEISH
+ top significados (posterior | prior) -> lat, lon:
+   100.000% | 100.000%  (frases livres sem direcao/distancia legiveis)
+    0.000% |  0.000%   4.100 rad   8.000 pol ( 56.8 mi) -> 37.625, -122.905
+    0.000% |  0.000%   1.100 rad   8.000 pol ( 56.8 mi) -> 38.026, -120.887
+    0.000% |  0.000%   8.000 rad  10.500 pol ( 74.5 mi) -> 37.420, -120.676 | como relogio 37.637, -123.247
+    0.000% |  0.000%   8.000 rad   4.100 pol ( 29.1 mi) -> 37.702, -121.431 | como relogio 37.786, -122.435
+    0.000% |  0.000%   8.000 rad   1.250 pol (  8.9 mi) -> 37.827, -121.767 | como relogio 37.852, -122.073
+    0.000% |  0.000%   3.125 rad  10.000 pol ( 71.0 mi) -> 36.892, -122.272
+    0.000% |  0.000%   7.000 rad   1.250 pol (  8.9 mi) -> 37.950, -121.776 | como relogio 37.794, -122.033
+    0.000% |  0.000%   5.000 rad   4.100 pol ( 29.1 mi) -> 38.114, -122.361 | como relogio 37.471, -121.793
+    0.000% |  0.000%   9.000 rad   4.100 pol ( 29.1 mi) -> 37.463, -121.845 | como relogio 38.004, -122.426
+
+--- peso de frase: qwen ---
+frases efetivas: prior 2 -> posterior 3 (-0.74 bits); lista de 90%: 4 frases
+significados 3151 ; efetivos: prior 1 -> posterior 1 (-0.00 bits); lista de 90%: 1 significados
+ top frases (posterior | prior):
+   69.746% |  0.077%  RADIANSARETHENUMERICALDEGREESOFA
+   15.571% | 16.078%  SETTHECOMPASSESTOTHEINVERSEOFTHE
+    2.591% |  0.035%  TOFINDTHECOORDINATESOFTHETARGETO
+    2.543% |  0.003%  TAKEYOURNORTHONTHISMAPANDTRAVELA
+    2.112% |  0.091%  ATSOMEPOINTONEARTHTHEREISATARGET
+    1.634% |  0.989%  THECROSSHAIRSONTHEMAPPOINTTOTHEH
+    1.214% |  1.686%  STARTATTHEEQUATORANDGODUESOUTHAT
+    1.188% |  0.001%  YOUHAVEUNTILLVALENTINESDAYTODIGO
+ top significados (posterior | prior) -> lat, lon:
+   99.982% | 100.000%  (frases livres sem direcao/distancia legiveis)
+    0.008% |  0.000%   3.250 rad   2.000 pol ( 14.2 mi) -> 37.692, -122.017
+    0.002% |  0.000%   0.000 rad   1.800 pol ( 12.8 mi) -> 38.059, -121.846
+    0.002% |  0.000%   0.000 rad   1.700 pol ( 12.1 mi) -> 38.049, -121.850
+    0.001% |  0.000%   3.250 rad  10.000 pol ( 71.0 mi) -> 36.935, -122.426
+    0.001% |  0.000%   0.000 rad   1.300 pol (  9.2 mi) -> 38.010, -121.865
+    0.001% |  0.000%  10.000 rad   8.200 pol ( 58.2 mi) -> 37.338, -122.731 | como relogio 38.498, -122.645
+    0.000% |  0.000%  10.000 rad   3.200 pol ( 22.7 mi) -> 37.669, -122.233 | como relogio 38.122, -122.199
+    0.000% |  0.000%   6.600 rad   2.000 pol ( 14.2 mi) -> 38.050, -121.764
+    0.000% |  0.000%   6.600 rad   0.250 pol (  1.8 mi) -> 37.903, -121.895
+
+estabilidade: top 20 significados em comum: uniforme x quadrigramas 1/20, uniforme x qwen 2/20, quadrigramas x qwen 1/20

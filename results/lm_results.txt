@@ -1,0 +1,15 @@
+[ 1/10] THE KEY IS BURIED UNDER THE OLD OAK TREE dist=26 rerank quad=201/201 lm=  1/201 | busca: acerto=  3% LM(achado)= -55.74 LM(verdade)= -33.99 -> 'HE WITH ALL THA LETTER AND WAS COMING OR'  (71s)
+[ 2/10] MEET ME AT THE BRIDGE AFTER MIDNIGHT AN dist=27 rerank quad=201/201 lm=  1/201 | busca: acerto=  3% LM(achado)= -56.16 LM(verdade)= -37.79 -> 'I READ YOUR IS ON THIS MAP AND THE WILL BE'  (76s)
+[ 3/10] THE POLICE WILL NEVER FIND THE CARILEF dist=26 rerank quad=201/201 lm=  1/201 | busca: acerto=  9% LM(achado)= -58.64 LM(verdade)= -54.08 -> 'BUT THAT S ONCE AND ON OF THEM SAYS ONE OF'  (53s)
+[ 4/10] IHID THE LETTERS INSIDE THE PIA NO AT MY dist=27 rerank quad=201/201 lm=  2/201 | busca: acerto=  3% LM(achado)= -52.34 LM(verdade)= -71.74 -> 'SHOULD NOTHING THEN BUT HE WAS NEVER AT'  (76s)
+[ 5/10] WATCH THE SOUTH ROAD WHEN THE FOG COMES dist=27 rerank quad=201/201 lm=  1/201 | busca: acerto=  6% LM(achado)= -51.23 LM(verdade)= -47.05 -> 'E ANSWER WILL BE CONVERGING ON THAT SO I'  (81s)
+[ 6/10] THE MONEY WAS SPL IT FOUR WAYS BUT NO BOD dist=23 rerank quad=201/201 lm=  1/201 | busca: acerto= 12% LM(achado)= -58.61 LM(verdade)= -70.47 -> 'OUR STROINESS AND THE MEN WISH FOR THEM'  (70s)
+[ 7/10] SHE WROTE THE NUMBERS ON THE BACK OF ARE dist=25 rerank quad=201/201 lm=  1/201 | busca: acerto=  0% LM(achado)= -56.86 LM(verdade)= -41.85 -> 'TEND THAT WE REPLY ON THE VERY DAY AND TO'  (72s)
+[ 8/10] TAKE THE NORTH TRAIL PAST THE WATER TO W dist=26 rerank quad=201/201 lm=  1/201 | busca: acerto=  9% LM(achado)= -58.26 LM(verdade)= -51.53 -> 'TO YOU III SENT I WOULD THAT THE WAR HAVE'  (57s)
+[ 9/10] THE BOX IS SIX FEET DOWN BEHIND THE CHUR dist=26 rerank quad=201/201 lm=  1/201 | busca: acerto=  3% LM(achado)= -52.89 LM(verdade)= -52.46 -> 'DIRECTLY OUT HERE OUT HERE WAS VERGING'  (90s)
+[10/10] I WILL CALL THE PAPER AGAIN WHEN THEM OO dist=26 rerank quad=176/201 lm=  1/201 | busca: acerto= 19% LM(achado)= -55.73 LM(verdade)= -60.14 -> 'REALLY FOR THE IF ITS BECOME THAT THING'  (69s)
+
+RESUMO
+re-ranking  quad: mediana=201 top1=0% top10=0%
+re-ranking  LM  : mediana=1 top1=90% top10=100%
+busca LM: acerto medio por letra=7%; achado pontua acima da verdade em 30% dos casos

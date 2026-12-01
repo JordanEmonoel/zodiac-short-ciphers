@@ -1,0 +1,72 @@
+=== Frases de 1-3 palavras (3000 palavras; 3 palavras usa as 800 mais comuns nas 2 primeiras) ===
+   com exatamente 0 erro(s): 20 frases
+   com exatamente 1 erro(s): 5,581 frases
+
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]
+Loading weights:   5%|5         | 17/338 [00:00<00:02, 148.43it/s]
+Loading weights:  10%|#         | 35/338 [00:00<00:02, 124.66it/s]
+Loading weights:  14%|#4        | 49/338 [00:00<00:02, 130.19it/s]
+Loading weights:  19%|#8        | 63/338 [00:00<00:02, 118.43it/s]
+Loading weights:  22%|##2       | 76/338 [00:00<00:02, 121.95it/s]
+Loading weights:  26%|##6       | 89/338 [00:00<00:02, 119.31it/s]
+Loading weights:  30%|###       | 102/338 [00:00<00:01, 120.49it/s]
+Loading weights:  34%|###4      | 115/338 [00:00<00:01, 120.94it/s]
+Loading weights:  38%|###7      | 128/338 [00:01<00:01, 121.21it/s]
+Loading weights:  42%|####1     | 141/338 [00:01<00:01, 115.24it/s]
+Loading weights:  45%|####5     | 153/338 [00:01<00:01, 108.13it/s]
+Loading weights:  49%|####8     | 165/338 [00:01<00:01, 104.96it/s]
+Loading weights:  54%|#####3    | 181/338 [00:01<00:01, 114.82it/s]
+Loading weights:  57%|#####7    | 193/338 [00:01<00:01, 108.37it/s]
+Loading weights:  61%|######    | 205/338 [00:01<00:01, 104.93it/s]
+Loading weights:  64%|######3   | 216/338 [00:01<00:01, 95.62it/s] 
+Loading weights:  67%|######7   | 227/338 [00:02<00:01, 94.57it/s]
+Loading weights:  70%|#######   | 237/338 [00:02<00:01, 89.45it/s]
+Loading weights:  74%|#######4  | 251/338 [00:02<00:00, 101.47it/s]
+Loading weights:  78%|#######7  | 263/338 [00:02<00:00, 92.64it/s] 
+Loading weights:  81%|########  | 273/338 [00:02<00:00, 90.33it/s]
+Loading weights:  86%|########5 | 289/338 [00:02<00:00, 97.37it/s]
+Loading weights:  88%|########8 | 299/338 [00:02<00:00, 93.71it/s]
+Loading weights:  93%|#########2| 313/338 [00:02<00:00, 97.27it/s]
+Loading weights:  96%|#########5| 323/338 [00:03<00:00, 94.22it/s]Loading weights: 100%|##########| 338/338 [00:03<00:00, 108.96it/s]
+   mais plausiveis com 0 erro(s) (Qwen2.5-1.5B, log-prob em nats):
+       -29.36  SHE STATE THESE
+       -29.61  ROOM I VISITORS
+       -30.09  SEE STATE THESE
+       -30.26  TILL EYE HEALTH
+       -30.46  LONGER EYE ONLY
+       -31.75  TELL EYE HEALTH
+       -32.05  MEANS USE SHAME
+       -32.29  TALK EYE HEALTH
+       -32.87  RATHER EYES TRY
+       -32.89  ANSWER EYES SAY
+       -33.29  TOLD EYE HEALTH
+       -33.68  OUR NEVER ERROR
+       -33.97  SHIP NONE NOISE
+       -34.52  LEAVE PELEG ALL
+       -34.93  ROOMS USE SHORE
+       -35.52  SAID NONE NOISE
+       -36.05  NEED EYE DEPEND
+       -36.32  END NEVER ELDER
+       -37.22  LAID EYES EVILS
+       -40.25  LAY CIVILITY LL
+   mais plausiveis com 1 erro(s) (Qwen2.5-1.5B, log-prob em nats):
+       -18.46  OF IMAGINATION
+       -19.92  ON IMAGINATION
+       -20.14  OR IMAGINATION
+       -20.33  THOSE WERE YOUR
+       -20.39  SHE WROTE THESE
+       -20.43  EVERYBODY NEED
+       -20.80  THESE PEOPLE TO
+       -21.54  SWEET MISTRESS
+       -21.67  THOUGH WE WROTE
+       -21.88  WHOSE WERE YOUR
+       -21.88  THERE WERE NEAR
+       -22.12  ANOTHER THROAT
+       -22.18  THOSE WERE BOTH
+       -22.19  CAN I REFERENCE
+       -22.35  ARE PEOPLE REAL
+       -22.37  THOSE WERE FOUR
+       -22.46  CONCLUDED ONCE
+       -22.53  IN EITHER THEIR
+       -22.59  THINGS WE WRITE
+       -22.63  SMALLEST LEAST

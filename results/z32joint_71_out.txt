@@ -1,0 +1,75 @@
+=== Z32 real: 19978 frases candidatas ===
+
+--- peso de frase: uniforme ---
+frases efetivas: prior 19978 -> posterior 4774 (2.07 bits); lista de 90%: 5534 frases
+significados 3149 ; efetivos: prior 1788 -> posterior 836 (1.10 bits); lista de 90%: 895 significados
+ top frases (posterior | prior):
+    0.491% |  0.005%  ITISTWOPOINTTWORADSBYHALFINCHOUT
+    0.424% |  0.005%  ITISTWOPOINTTWORADBYAHALFINCHOUT
+    0.423% |  0.005%  ITISTWOPOINTTWORADBYSEVENINCHOUT
+    0.423% |  0.005%  ITISTWORADBYTWOPOINTSEVENINCHOUT
+    0.398% |  0.005%  GOOUTINSSIXPOINTTHREEALONGRADTWO
+    0.377% |  0.005%  GOOUTINFIVEPOINTTHREEALONGRADTWO
+    0.362% |  0.005%  ITISTWOPOINTTWORADSELEVENINCHOUT
+    0.351% |  0.005%  ITISTWOPOINTTWORADSBYFIVEINCHOUT
+ top significados (posterior | prior) -> lat, lon:
+    1.951% |  0.215%   0.500 rad   2.200 pol ( 15.6 mi) -> 38.040, -121.709
+    1.457% |  0.175%   2.200 rad   0.500 pol (  3.5 mi) -> 37.841, -121.875
+    0.802% |  0.145%  12.000 rad   6.600 pol ( 46.9 mi) -> 38.536, -122.145 | como relogio 38.531, -121.664
+    0.747% |  0.045%   0.500 rad   5.200 pol ( 36.9 mi) -> 38.256, -121.430
+    0.739% |  0.100%   6.600 rad  12.000 pol ( 85.2 mi) -> 38.892, -121.016
+    0.704% |  0.035%   4.000 rad   5.200 pol ( 36.9 mi) -> 37.665, -122.534 | como relogio 37.491, -121.451
+    0.704% |  0.035%   5.000 rad   4.200 pol ( 29.8 mi) -> 38.119, -122.371 | como relogio 37.461, -121.790
+    0.684% |  0.100%   2.200 rad   5.000 pol ( 35.5 mi) -> 37.471, -121.521
+    0.657% |  0.020%   6.600 rad   0.250 pol (  1.8 mi) -> 37.903, -121.895
+    0.625% |  0.205%   0.000 rad   8.000 pol ( 56.8 mi) -> 38.669, -121.611
+
+--- peso de frase: quadrigramas ---
+frases efetivas: prior 17 -> posterior 6 (1.49 bits); lista de 90%: 7 frases
+significados 3149 ; efetivos: prior 12 -> posterior 5 (1.34 bits); lista de 90%: 5 significados
+ top frases (posterior | prior):
+   41.977% |  4.451%  ITISFOURPOINTONERADANDINEIGHTOUT
+   32.986% |  3.665%  ITISONEPOINTONERADSANDINEIGHTOUT
+    4.490% |  0.030%  ITISINTENANDONEHALFATRADEIGHTOUT
+    4.008% | 15.846%  ATINFOURPOINTONEALONGTHERADEIGHT
+    3.409% |  4.729%  THERADEIGHTANDONEANDAQUARTERINCH
+    2.172% |  1.242%  THERADTHREEANDONEEIGHTHATTENINCH
+    2.075% | 19.771%  ITISATONEPOINTONERADSTHENINEIGHT
+    1.402% |  0.927%  THERADSEVENANDONEANDAQUARTERINCH
+ top significados (posterior | prior) -> lat, lon:
+   43.319% |  5.647%   4.100 rad   8.000 pol ( 56.8 mi) -> 37.625, -122.905
+   35.492% | 24.457%   1.100 rad   8.000 pol ( 56.8 mi) -> 38.026, -120.887
+    4.492% |  0.117%   8.000 rad  10.500 pol ( 74.5 mi) -> 37.420, -120.676 | como relogio 37.637, -123.247
+    4.206% | 15.871%   8.000 rad   4.100 pol ( 29.1 mi) -> 37.702, -121.431 | como relogio 37.786, -122.435
+    3.419% |  4.738%   8.000 rad   1.250 pol (  8.9 mi) -> 37.827, -121.767 | como relogio 37.852, -122.073
+    2.350% |  2.795%   3.125 rad  10.000 pol ( 71.0 mi) -> 36.892, -122.272
+    1.402% |  0.927%   7.000 rad   1.250 pol (  8.9 mi) -> 37.950, -121.776 | como relogio 37.794, -122.033
+    1.133% |  0.176%   5.000 rad   4.100 pol ( 29.1 mi) -> 38.114, -122.361 | como relogio 37.471, -121.793
+    0.971% |  5.659%   9.000 rad   4.100 pol ( 29.1 mi) -> 37.463, -121.845 | como relogio 38.004, -122.426
+    0.514% |  0.443%   8.000 rad  10.000 pol ( 71.0 mi) -> 37.442, -120.735 | como relogio 37.648, -123.184
+
+--- peso de frase: qwen ---
+frases efetivas: prior 21 -> posterior 17 (0.29 bits); lista de 90%: 18 frases
+significados 3149 ; efetivos: prior 19 -> posterior 15 (0.38 bits); lista de 90%: 16 significados
+ top frases (posterior | prior):
+   28.761% |  7.163%  THREEANDONEQUARTERRADIANSTWOINCH
+   14.817% | 16.800%  INFIVEANDTHREEQUARTERSRADIANSTEN
+    8.571% |  2.124%  ONEPOINTTHREEINONEPOINTTWORADIAN
+    5.553% |  3.174%  ONEPOINTTHREEINTWOPOINTTWORADIAN
+    4.128% |  3.059%  THREEANDONEQUARTERRADIANSTENINCH
+    3.642% |  0.340%  THETENRADIANANDTHREEPOINTTWOINCH
+    3.589% |  1.305%  THREEANDONEQUARTERRADSANDTWOINCH
+    3.022% |  3.668%  INNINEANDTHREEQUARTERSRADIANSTEN
+ top significados (posterior | prior) -> lat, lon:
+   32.540% |  8.498%   3.250 rad   2.000 pol ( 14.2 mi) -> 37.692, -122.017
+   14.817% | 16.800%  10.000 rad   5.750 pol ( 40.8 mi) -> 37.500, -122.487 | como relogio 38.314, -122.426
+    8.571% |  2.124%   1.200 rad   1.300 pol (  9.2 mi) -> 37.892, -121.745
+    5.553% |  3.174%   2.200 rad   1.300 pol (  9.2 mi) -> 37.775, -121.812
+    4.288% |  3.214%   3.250 rad  10.000 pol ( 71.0 mi) -> 36.935, -122.426
+    3.642% |  0.340%  10.000 rad   3.200 pol ( 22.7 mi) -> 37.669, -122.233 | como relogio 38.122, -122.199
+    3.022% |  3.668%  10.000 rad   9.750 pol ( 69.2 mi) -> 37.235, -122.886 | como relogio 38.614, -122.783
+    2.870% |  0.675%   0.000 rad   1.300 pol (  9.2 mi) -> 38.010, -121.865
+    2.703% |  0.291%  10.000 rad   8.200 pol ( 58.2 mi) -> 37.338, -122.731 | como relogio 38.498, -122.645
+    2.455% |  1.985%  10.000 rad   1.250 pol (  8.9 mi) -> 37.799, -122.039 | como relogio 37.976, -122.026
+
+estabilidade: top 20 significados em comum: uniforme x quadrigramas 0/20, uniforme x qwen 1/20, quadrigramas x qwen 0/20

@@ -1,0 +1,21 @@
+objetivo=kl w=0 t0=3
+   L esforco  acerto  sucesso  gap medio  gap>0   (S=63, 10 cifras)
+  32   curto     12%       0%       34.7  10/10
+  32   medio      9%       0%       37.5  10/10
+  32   longo     10%       0%       37.6  10/10
+ 100   curto      8%       0%       78.7  10/10
+ 100   medio      9%       0%       93.5  10/10
+ 100   longo      7%       0%       94.8  10/10
+ 200   curto     16%       0%      114.6  10/10
+ 200   medio     20%       0%      135.8  10/10
+ 200   longo     16%       0%      136.7  10/10
+ 340   curto     35%       0%       97.0  10/10
+ 340   medio     41%       0%      119.3  10/10
+ 340   longo     41%       0%      119.3  10/10
+
+=== Z32 real (32 simbolos, 29 distintos) ===
+score de textos verdadeiros de 32 letras (sinteticos): mediana -121.6, max -109.2
+  curto  melhor score   -89.2  ETHATHATHEMETHATINTHERETHERETHAT  HHERETHERINEDTHEREDTHERETHATHERH  EETHENTHEREDINGTHECONTHERETHATHE
+  medio  melhor score   -85.5  DTHERETHERETHERETHERTHEREDTHERET  DTHERETHATHEREANDTHATHEREDTHERET  REDTHEREDTHERETHATTHERTHERETHERE
+  longo  melhor score   -85.2  NDTHATHEREANDTHEREDTHATIONTHERED  EANDTHERETHATHEREDTHATHERETHEREA  ETHERETHATHERETHATTHERETHERETHAT
+  top-5 em comum entre medio e longo: 0

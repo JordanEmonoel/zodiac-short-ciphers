@@ -1,0 +1,12 @@
+pronto L32_S63_0 4g
+pronto Z32 4g
+pronto L32_S63_1 4g
+pronto L75_S63_0 4g
+pronto L75_S63_1 4g
+
+cifra        modelo log10 chaves  log10 N(pontuacao >= nivel da verdade)
+Z32          4g            41.03  textos reais 32 letras: p50=26.20  p90=22.92  max=14.78
+L32_S63_0    4g            35.37  verdade E=-127.0:  22.84
+L32_S63_1    4g            35.37  verdade E=-133.4:  23.55
+L75_S63_0    4g            63.67  verdade E=-322.8:  39.76
+L75_S63_1    4g            59.43  verdade E=-302.8:  31.38

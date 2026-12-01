@@ -1,0 +1,17 @@
+familia                                |  Z13 <=8d Z13 classe  Z13 exato | Z32 >=29d Z32 classe
+substituicao simples                   |   2.20e-1    7.68e-2     0.00e0 |    0.00e0     0.00e0
+Vigenere periodo 2                     |   1.26e-1    4.33e-2     0.00e0 |    0.00e0     0.00e0
+Vigenere periodo 3                     |   1.10e-1    3.84e-2     0.00e0 |    0.00e0     0.00e0
+Vigenere periodo 5                     |   8.12e-2    3.02e-2     0.00e0 |    0.00e0     0.00e0
+Vigenere periodo 7                     |   7.10e-2    2.72e-2    2.00e-7 |    0.00e0     0.00e0
+Playfair                               |   1.02e-1    3.82e-2     0.00e0 |    0.00e0     0.00e0
+Bifid (periodo 5)                      |   9.22e-2    3.41e-2     0.00e0 |    0.00e0     0.00e0
+Polybius (pares de coordenadas)        |    1.00e0     0.00e0     0.00e0 |    0.00e0     0.00e0
+transposicao colunar                   |   2.20e-1    7.69e-2     0.00e0 |    0.00e0     0.00e0
+rail fence                             |   2.20e-1    7.65e-2     0.00e0 |    0.00e0     0.00e0
+simples + simbolos nulos               |   7.83e-2    2.88e-2     0.00e0 |   6.00e-7    4.00e-7
+2 alfabetos de desenhos alternados     |   4.08e-2    1.47e-2     0.00e0 |   1.60e-6    1.60e-6
+3 alfabetos de desenhos alternados     |   2.00e-2    7.25e-3     0.00e0 |   1.40e-4    1.06e-4
+homofonica chave pequena (26-40)       |   4.10e-2    1.57e-2     0.00e0 |   1.38e-4    1.17e-4
+homofonica estilo Zodiaco (45-65)      |   2.72e-4    1.22e-4     0.00e0 |   2.03e-1    9.57e-2
+homofonica grande + preguicosa         |   4.95e-2    1.85e-2     0.00e0 |   1.02e-1    4.80e-2

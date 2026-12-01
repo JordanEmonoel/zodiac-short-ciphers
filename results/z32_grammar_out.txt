@@ -1,0 +1,24 @@
+frases distintas de 32 letras: 943,093   pares (radianos, polegadas) distintos: 3,333
+encaixam no padrao real do Z32: 371  (1 em 2,542)
+padroes aleatorios: mediana 174, p90 417, max 1571
+fracao de padroes aleatorios com >= encaixes que o real: 0.136
+
+pares (rad, pol) com pelo menos 1 frase que encaixa: 197 de 3,333 (5.9%)
+pares com mais frases que encaixam (rad, pol -> lat, lon):
+     8  0.500 rad   7.00 pol ( 44.8 mi) -> 38.336, -121.327   ex: ITISSEVENINCHESONEHALFRADIANSOUT
+     8  1.000 rad  18.00 pol (115.2 mi) -> 38.336, -119.879   ex: ITEIGHTEENINCHALONGONERADIANSOUT
+     8  2.000 rad  18.00 pol (115.2 mi) -> 36.775, -120.330   ex: ITEIGHTEENINCHALONGTWORADIANSOUT
+     8  6.000 rad  18.00 pol (115.2 mi) -> 39.551, -121.889   ex: ITEIGHTEENINCHALONGSIXRADIANSOUT
+     7  0.500 rad  18.00 pol (115.2 mi) -> 39.051, -120.404   ex: ITEIGHTEENINCHESONHALFRADIANSOUT
+     6  1.100 rad  10.00 pol ( 64.0 mi) -> 38.044, -120.757   ex: THEONEPOINTONERADIANSTHENTENINCH
+     6  0.500 rad  20.00 pol (128.0 mi) -> 39.181, -120.236   ex: ITTWENTYINCHANDONEHALFRADIANSOUT
+     5  1.100 rad   2.00 pol ( 12.8 mi) -> 37.914, -121.683   ex: THEONEPOINTONERADIANSTHENTWOINCH
+     5  2.200 rad   2.00 pol ( 12.8 mi) -> 37.734, -121.773   ex: THETWOPOINTTWORADIANSTHENTWOINCH
+     5  2.200 rad  10.00 pol ( 64.0 mi) -> 37.141, -121.206   ex: THETWOPOINTTWORADIANSTHENTENINCH
+     5  5.000 rad  18.00 pol (115.2 mi) -> 38.800, -123.681   ex: ITEIGHTEENINCHESONFIVERADIANSOUT
+     5  0.500 rad   6.00 pol ( 38.4 mi) -> 38.271, -121.411   ex: ITSATSIXINCHESOUTAHALFRADIANSOUT
+     4  0.000 rad   1.30 pol (  8.3 mi) -> 37.997, -121.870   ex: ONEPOINTTHREEINCHALONGZERORADIAN
+     4  0.000 rad   1.70 pol ( 10.9 mi) -> 38.032, -121.856   ex: ONEPOINTSEVENINCHALONGZERORADIAN
+     4  0.000 rad   1.80 pol ( 11.5 mi) -> 38.041, -121.853   ex: ONEPOINTEIGHTINCHALONGZERORADIAN
+
+Grinell 4 rad 5 pol: frases geradas 3,642, encaixam 2

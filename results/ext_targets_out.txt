@@ -1,0 +1,17 @@
+=== peso de frase: uniforme ===
+T1 4 rad / 5 pol: prior 0.0300% -> posterior 0.0105%; fator de Bayes 0.35 (-1.52 bits); fracao do prior com fator >= isso: 0.564; ponto 37.694, -122.451 (2.2 mi de Ingleside)
+T2 <=1 mi de Ingleside: nenhum significado cai ali
+T2 <=3 mi de Ingleside: prior 0.260%; fator de Bayes 1.42 (+0.50 bits); giros com fator >= : p = 0.283 (359 giros validos)
+T3 dentro de SF: prior 0.305%; fator de Bayes 0.58 (-0.80 bits); giros com fator >= : p = 0.717 (359 giros validos)
+
+=== peso de frase: quadrigramas ===
+T1 4 rad / 5 pol: prior 0.0000% -> posterior 0.0000%; fator de Bayes 6.98 (+2.80 bits); fracao do prior com fator >= isso: 0.058; ponto 37.694, -122.451 (2.2 mi de Ingleside)
+T2 <=1 mi de Ingleside: nenhum significado cai ali
+T2 <=3 mi de Ingleside: prior 0.000%; fator de Bayes 9.11 (+3.19 bits); giros com fator >= : p = 0.100 (359 giros validos)
+T3 dentro de SF: prior 0.000%; fator de Bayes 0.49 (-1.04 bits); giros com fator >= : p = 0.583 (359 giros validos)
+
+=== peso de frase: qwen ===
+T1 4 rad / 5 pol: prior 0.0000% -> posterior 0.0000%; fator de Bayes 3.89 (+1.96 bits); fracao do prior com fator >= isso: 0.050; ponto 37.694, -122.451 (2.2 mi de Ingleside)
+T2 <=1 mi de Ingleside: nenhum significado cai ali
+T2 <=3 mi de Ingleside: prior 0.003%; fator de Bayes 0.07 (-3.80 bits); giros com fator >= : p = 0.742 (359 giros validos)
+T3 dentro de SF: prior 0.017%; fator de Bayes 0.11 (-3.15 bits); giros com fator >= : p = 0.731 (359 giros validos)

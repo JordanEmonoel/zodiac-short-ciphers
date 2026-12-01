@@ -1,0 +1,12 @@
+== C: chave grande + preguicosa
+simulados por classe: 6000000  aceitos: mesma chave 201608 (3.360e-2), chave diferente 204525 (3.409e-2); razao de aceitacao mesma/diferente = 0.986
+
+real	0m17.364s
+user	0m0.015s
+sys	0m0.000s
+== A: chave grande, rodizio normal
+simulados por classe: 199999992  aceitos: mesma chave 231590 (1.158e-3), chave diferente 294513 (1.473e-3); razao de aceitacao mesma/diferente = 0.786
+
+real	10m29.634s
+user	0m0.015s
+sys	0m0.000s

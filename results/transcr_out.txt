@@ -1,0 +1,72 @@
+=== Z13: leituras documentadas ===
+leitura                         n   d janelas<= | P(K<=40)  BF norm  BF preg |    acaso estrito   acaso frouxo
+canonica AENz0K0M0[NAM         13   8    0.0000 |   0.980    182.9      1.8 |    0 encontrados   1 em 1300896
+[ = t do Z408/Z340 (media)     13   8    0.0000 |   0.980    182.9      1.8 |    0 encontrados   1 em 1300896
+circulos diferentes (baixa)    13  10    0.0193 |   0.754      9.3      1.6 |       1 em 89717      1 em 3930
+so o 2o circulo diferente      13   9    0.0055 |   0.917     37.6      1.8 |     1 em 1300896     1 em 68468
+so o 3o circulo diferente      13   9    0.0055 |   0.917     37.6      1.8 |     1 em 2601791     1 em 96363
+so o 1o circulo diferente      13   9    0.0055 |   0.917     37.6      1.8 |      1 em 867264     1 em 72272
+mira = nulo, 12 simb. (baixa)  12   7    0.0000 |   0.984    231.0      1.9 |    0 encontrados   1 em 2601792
+lida de tras p/ frente (baixa) 13   8    0.0000 |   0.980    182.9      1.8 |     1 em 2601791   1 em 1300896
+
+=== Z13: todos os erros de leitura unicos (fusoes e separacoes) ===
+leitura                         n   d janelas<= | P(K<=40)  BF norm  BF preg |    acaso estrito   acaso frouxo
+fusao A=E                      13   7    0.0000 |   0.994    555.1      1.9 |    0 encontrados  0 encontrados
+fusao A=N                      13   7    0.0000 |   0.995    768.2      1.9 |    0 encontrados  0 encontrados
+fusao A=z                      13   7    0.0000 |   0.994    555.1      1.9 |     1 em 2601791   1 em 2601791
+fusao A=0                      13   7    0.0000 |   0.989    251.9      1.8 |    0 encontrados  0 encontrados
+fusao A=K                      13   7    0.0000 |   0.994    555.1      1.9 |    0 encontrados  0 encontrados
+fusao A=M                      13   7    0.0000 |   0.995    768.2      1.9 |    0 encontrados  0 encontrados
+fusao A=[                      13   7    0.0000 |   0.994    555.1      1.9 |    0 encontrados  0 encontrados
+fusao E=N                      13   7    0.0000 |   0.994    555.1      1.9 |    0 encontrados  0 encontrados
+fusao E=z                      13   7    0.0000 |   0.992    596.7      2.0 |    0 encontrados  0 encontrados
+fusao E=0                      13   7    0.0000 |   0.994    518.0      1.9 |    0 encontrados  0 encontrados
+fusao E=K                      13   7    0.0000 |   0.992    596.7      2.0 |    0 encontrados  0 encontrados
+fusao E=M                      13   7    0.0000 |   0.994    555.1      1.9 |    0 encontrados   1 em 2601791
+fusao E=[                      13   7    0.0000 |   0.992    596.7      2.0 |    0 encontrados  0 encontrados
+fusao N=z                      13   7    0.0000 |   0.994    555.1      1.9 |    0 encontrados  0 encontrados
+fusao N=0                      13   7    0.0000 |   0.989    251.9      1.8 |    0 encontrados  0 encontrados
+fusao N=K                      13   7    0.0000 |   0.994    555.1      1.9 |    0 encontrados  0 encontrados
+fusao N=M                      13   7    0.0000 |   0.995    768.2      1.9 |    0 encontrados  0 encontrados
+fusao N=[                      13   7    0.0000 |   0.994    555.1      1.9 |    0 encontrados  0 encontrados
+fusao z=0                      13   7    0.0000 |   0.994    518.0      1.9 |    0 encontrados  0 encontrados
+fusao z=K                      13   7    0.0000 |   0.992    596.7      2.0 |    0 encontrados  0 encontrados
+fusao z=M                      13   7    0.0000 |   0.994    555.1      1.9 |    0 encontrados  0 encontrados
+fusao z=[                      13   7    0.0000 |   0.992    596.7      2.0 |    0 encontrados  0 encontrados
+fusao 0=K                      13   7    0.0000 |   0.994    518.0      1.9 |    0 encontrados  0 encontrados
+fusao 0=M                      13   7    0.0000 |   0.989    251.9      1.8 |    0 encontrados  0 encontrados
+fusao 0=[                      13   7    0.0000 |   0.994    518.0      1.9 |    0 encontrados  0 encontrados
+fusao K=M                      13   7    0.0000 |   0.994    555.1      1.9 |    0 encontrados  0 encontrados
+fusao K=[                      13   7    0.0000 |   0.992    596.7      2.0 |    0 encontrados   1 em 2601791
+fusao M=[                      13   7    0.0000 |   0.994    555.1      1.9 |    0 encontrados  0 encontrados
+separa pos 0 (A)               13   9    0.0055 |   0.930     43.5      1.7 |      1 em 867264    1 em 130090
+separa pos 2 (N)               13   9    0.0055 |   0.930     43.5      1.7 |     1 em 2601791    1 em 136936
+separa pos 4 (0)               13   9    0.0055 |   0.917     37.6      1.8 |      1 em 867264     1 em 72272
+separa pos 6 (0)               13   9    0.0055 |   0.917     37.6      1.8 |     1 em 1300896     1 em 68468
+separa pos 7 (M)               13   9    0.0055 |   0.930     43.5      1.7 |      1 em 325224     1 em 96363
+separa pos 8 (0)               13   9    0.0055 |   0.917     37.6      1.8 |     1 em 2601791     1 em 96363
+separa pos 10 (N)              13   9    0.0055 |   0.930     43.5      1.7 |     1 em 2601791    1 em 136936
+separa pos 11 (A)              13   9    0.0055 |   0.930     43.5      1.7 |      1 em 867264    1 em 130090
+separa pos 12 (M)              13   9    0.0055 |   0.930     43.5      1.7 |      1 em 325224     1 em 96363
+
+=== Z32: leituras documentadas ===
+leitura                              d pares bits rep  P(K>=45) K mediana radianos unicidade  U>32?
+canonica                            29     3     11.9     0.995       72     371/371      42.6    sim
+| = I serifado (baixa)              29     3     11.9     0.995       72     371/371      42.6    sim
+[ = t (media)                       29     3     11.9     0.995       72     371/371      42.6    sim
+j = tau separado (baixa)            29     3     11.9     0.995       72     371/371      42.6    sim
+triangulos iguais (baixa)           28     5     15.4     0.986       68      42/371      41.1    sim
+
+=== Z32: separacoes (cada repeticao lida como 2 desenhos) ===
+separa pos 0 (C)                    30     2      7.9     0.999       76     371/371      44.1    sim
+separa pos 1 (9)                    30     2      7.9     0.999       76     371/371      44.1    sim
+separa pos 5 (O)                    30     2      7.9     0.999       76     371/371      44.1    sim
+separa pos 13 (O)                   30     2      7.9     0.999       76     371/371      44.1    sim
+separa pos 25 (C)                   30     2      7.9     0.999       76     371/371      44.1    sim
+separa pos 31 (9)                   30     2      7.9     0.999       76     371/371      44.1    sim
+
+=== Z32: fusoes (406 pares de simbolos lidos como o mesmo) - resumo ===
+bits das repeticoes: min 14.5, mediana 15.9, max 17.6
+P(K>=45): min 0.982, mediana 0.982
+unicidade continua > 32 em 406/406
+fusoes que mais informam: fusao |=# (17.6 bits); fusao F=D (17.5 bits); fusao V=j (17.3 bits); fusao L=z (17.3 bits); fusao D=V (17.1 bits)

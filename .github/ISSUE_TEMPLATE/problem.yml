@@ -1,0 +1,24 @@
+name: Problem or discrepancy
+description: A script fails, a number does not reproduce, or a claim looks wrong.
+title: "[problem] "
+labels: ["problem"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Which test or file?
+      description: For example "D4" or "rust/z32joint".
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Command you ran, what you expected, what you got.
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      description: OS, Rust and Python versions, GPU if relevant.

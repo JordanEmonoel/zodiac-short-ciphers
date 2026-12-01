@@ -1,0 +1,17 @@
+rivais (ingles respeitando as 3 igualdades): 697  -> saturacao em 9.4 bits
+
+alocacao  rodizio c bits ganhos  rivais com peso>0
+z408           0.00        5.25           46 de 697
+z408           0.50        4.93           46 de 697
+z408           0.75        5.44           46 de 697
+z408           0.90        6.31           46 de 697
+z408           0.99        7.31           46 de 697
+z340           0.00        4.68           62 de 697
+z340           0.50        4.45           62 de 697
+z340           0.75        5.15           62 de 697
+z340           0.90        6.38           62 de 697
+z340           0.99        8.07           62 de 697
+todos k=7      0.00        0.61
+todos k=7      0.90        1.85
+
+teto medido: 8.1 bits  (faltam ~86 bits; 10^26 rivais -> ~10^24)

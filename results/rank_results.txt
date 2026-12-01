@@ -1,0 +1,17 @@
+[ 1/12] CURBSTONE FOR HIS PILLOW AND SHAKING O   distintos=29 solver_achou=False  pos_quad= 21/21  pos_qwen=  1/21  qwen_top1='CURBSTONE FOR HIS PILLOW AND SHAKING O'
+[ 2/12] THUS FAR SUCCESSFUL FUGITIVE FINDS NO    distintos=22 solver_achou=False  pos_quad= 21/21  pos_qwen=  1/21  qwen_top1='THUS FAR SUCCESSFUL FUGITIVE FINDS NO'
+[ 3/12] OF HIS UTILITARIAN CHARACTER ON HIS LO   distintos=25 solver_achou=False  pos_quad= 21/21  pos_qwen=  1/21  qwen_top1='OF HIS UTILITARIAN CHARACTER ON HIS LO'
+[ 4/12] THING NEVERTHELESS THAT MADE MEAL IT T   distintos=26 solver_achou=False  pos_quad= 21/21  pos_qwen=  2/21  qwen_top1='NPLE BUT IT WAS TO THING AND THERE COMAK'
+[ 5/12] TO SAIL IN NO OTHER THAN A NANTUCKET CRA distintos=26 solver_achou=False  pos_quad= 21/21  pos_qwen=  1/21  qwen_top1='TO SAIL IN NO OTHER THAN A NANTUCKET CRA'
+[ 6/12] SUPERNATURAL HAND SEEMED PLACED IN MI    distintos=25 solver_achou=False  pos_quad= 21/21  pos_qwen=  1/21  qwen_top1='SUPERNATURAL HAND SEEMED PLACED IN MI'
+[ 7/12] AND ALL WAS SAFE THE SCHOONER WAS RUN IN distintos=28 solver_achou=False  pos_quad= 21/21  pos_qwen=  3/21  qwen_top1='RBING OF THE R WITH THE COULD AFTENDMYS'
+[ 8/12] ALTOGETHER ALIEN AND HE TEROGENEOUSF     distintos=26 solver_achou=False  pos_quad= 21/21  pos_qwen=  1/21  qwen_top1='ALTOGETHER ALIEN AND HE TEROGENEOUSF'
+[ 9/12] TIME BUT I COULD NOT HELP STARING AT THI distintos=28 solver_achou=False  pos_quad= 21/21  pos_qwen=  1/21  qwen_top1='TIME BUT I COULD NOT HELP STARING AT THI'
+[10/12] THE ROOM WRAPPED UP IN HIS GREAT PILOT M distintos=26 solver_achou=False  pos_quad= 21/21  pos_qwen=  4/21  qwen_top1='HAMILYCOUSEEMP LEAVING BUT THE R AND W'
+[11/12] MAKER CHAPTER THE FIRST LOWER IN G CHAP  distintos=26 solver_achou=False  pos_quad= 21/21  pos_qwen=  6/21  qwen_top1='PLYTHOULD BE REST HE RING WHAT HE COULD'
+[12/12] COULD NOT GRASP THE TORMENTING MILD IM   distintos=26 solver_achou=False  pos_quad= 21/21  pos_qwen=  1/21  qwen_top1='COULD NOT GRASP THE TORMENTING MILD IM'
+
+RESUMO
+quadrigramas  mediana= 21.0  top1=  0%  top5=  0%  top10=  0%
+qwen          mediana=  1.0  top1= 67%  top5= 92%  top10=100%
+qwen melhor em 100% dos casos, empate 0%

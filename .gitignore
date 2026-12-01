@@ -1,0 +1,26 @@
+# build output
+target/
+target2/
+__pycache__/
+*.pyc
+.venv/
+
+# large or regenerable files
+*.bin
+*.pt
+*.npy
+quadgrams.*
+data/sbi/corpus.txt
+data/sbi/*.bin
+
+# third-party material: fetch it yourself, never commit it
+data/external/*
+!data/external/README.md
+data/mapimg/
+data/mapwork/
+*.jpg
+*.jpeg
+
+# private inputs
+*suspects*.txt
+data/names/

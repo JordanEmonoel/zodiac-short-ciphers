@@ -1,0 +1,14 @@
+Z408: transicoes que seguem o sucessor dominante 76.5%; mesmo simbolo 2x seguidas (letra com >=2 homofonos): 20/310
+Z340 (ordem de leitura): transicoes que seguem o sucessor dominante 48.4%; mesmo simbolo 2x seguidas (letra com >=2 homofonos): 52/258
+
+janelas de 32 do Z408 que passam: 51.7%; do Z340: 1.6%; juntas: 29.2%
+ingles (2,601,804 letras) que encaixa nas 3 repeticoes: 697 trechos; passam no rodizio: 3.4%
+fator de Bayes de passar: 8.47x  (de reprovar: 0.73x)
+
+candidatas de radianos: 371; passam no rodizio: 149 (esperado por acaso 13)
+    ATHALFRADIANSFOURTEENINCHALONGIT
+    ITEIGHTEENINCHESANDONERADIANSOUT
+    ITEIGHTEENINCHESANDSIXRADIANSOUT
+    ITEIGHTEENINCHESANDTWORADIANSOUT
+Z340 (ordem escrita): transicoes que seguem o sucessor dominante 56.6%; mesmo simbolo 2x seguidas (letra com >=2 homofonos): 22/258
+janelas de 32 do Z340 na ordem escrita que passam: 22.3%

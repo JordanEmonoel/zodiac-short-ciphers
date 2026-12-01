@@ -1,0 +1,10 @@
+# core (every Python script)
+numpy==2.5.5
+# language-model scripts only (lm_*.py, rank_experiment.py, qwen_constrained.py, sbi_train.py)
+torch==2.11.0
+transformers==5.24.1
+tokenizers==0.23.3
+safetensors==0.8.0
+accelerate==1.16.0
+# map measurement scripts only (python/map_measure/)
+pillow==12.3.0

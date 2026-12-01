@@ -1,0 +1,9 @@
+familia                                       bits Z13      U  bits Z32      U
+substituicao simples                              35.9   11.2         -      -
+transposicao colunar (4-9 col.) + desenhos        54.3   17.0         -      -
+Vigenere periodo 2 + desenhos                     45.3   14.1         -      -
+Vigenere periodo 5 + desenhos                     59.4   18.6         -      -
+homofonica (qualquer) - Z32                          -      -     136.3   42.6
+2-3 alfabetos de desenhos - Z32                      -      -     136.3   42.6
+falsas chaves esperadas, simples no Z13: 2^(35.9 - 13*3.2) = 2^-5.7
+falsas chaves esperadas, homofonica no Z32: 2^(136.3 - 32*3.2) = 2^33.9

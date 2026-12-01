@@ -1,0 +1,22 @@
+  return self._apply(lambda t: t.cuda(device))
+vocabulario 151936, tokens validos 77048
+contexto cartas: 2400 amostras, com direcao+distancia legiveis 1 (95s)
+contexto cartas+formato: 2400 amostras, com direcao+distancia legiveis 2 (226s)
+amostras 4800; frases distintas (por letras) 4791; becos sem saida 0
+novas (fora da gramatica): 4791, com direcao+distancia legiveis: 3
+geradas com maior prob. no contexto:
+    -18.61  X X X X X X X X X X X X X X X X X X X X X X X X X X X X X X X X
+    -20.21  Set the compasses to the inverse of the
+    -22.47  Start at the equator and go due south at
+    -23.00  The cross hairs on the map point to the H
+    -23.08  If you measure a minor arc of a circle of
+    -24.82  Starting at the intersection shown at
+    -25.38  At some point on earth there is a target
+    -25.55  Radians are the numerical degrees of a
+    -26.32  Set the sun at a bearing and measure the
+    -26.34  To find the coordinates of the target o
+    -26.35  This map will lead you to a location on H
+    -26.66  Set the compass equal to the position E
+    -26.79  Take a road map from the point at which a
+    -26.90  Draw a circle of circles around the mer
+    -27.31  The bullet goes left and right through

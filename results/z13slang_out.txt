@@ -1,0 +1,9 @@
+base      fam     frases | estrito     acaso       p |  frouxo     acaso       p
+giria     F1           8 |       0      0.00   1.000 |       0       0.0   1.000
+giria     F2       22204 |       0      0.00   1.000 |       0       0.0   1.000
+giria     F3     1826427 |       0      0.10   1.000 |       0       1.1   1.000
+controle  F1           4 |       0      0.00   1.000 |       0       0.0   1.000
+controle  F2       25357 |       0      0.00   1.000 |       0       0.0   1.000
+controle  F3     2405478 |       0      0.15   1.000 |       3       1.1   0.147
+
+encaixes no modelo ESTRITO (formato exato do Z13):

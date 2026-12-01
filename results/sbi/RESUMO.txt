@@ -1,0 +1,12 @@
+Teste otimo de parentesco Z13 x Z32 (inferencia baseada em simulacao)
+Fator de Bayes final = (aceitacao mesma/diferente, condicao d13<=9 e d32>=27) x (razao do classificador no par real)
+
+Cenario                                   aceitacao   classificador   fator final
+sem condicionar (validacao)                   -           1.31            (Z13 fora da distribuicao)
+A chaves grandes, rodizio normal            0.786         1.23            0.97
+C chaves grandes + selecao preguicosa       0.986         0.95            0.94
+B chave de qualquer tamanho (26-65)         0.048          ~1 (nao treinado)  ~0.05
+
+Validacao em pares reais (Z408xZ408/Z340xZ340 vs Z408xZ340): AUC 0.81 (sem cond.), 0.79 (A), 0.80 (C).
+Conclusao: o "parentesco" medido antes (fator 6-14 com 'vizinho <= 2', escolhido apos ver os dados) nao sobrevive
+ao teste otimo: neutro (~1) com chaves grandes, contra (~0.05) se o Z13 pode ter usado chave pequena.

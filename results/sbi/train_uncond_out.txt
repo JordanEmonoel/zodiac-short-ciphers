@@ -1,0 +1,12 @@
+  self.tr = nn.TransformerEncoder(enc, layers)
+sbi/train.bin: 2,000,000 pares balanceados (1,000,000 por classe); validacao simulada 200,000; dispositivo cuda
+  epoca 1: validacao simulada acerto 0.731  perda 0.5352 (acaso 0.6931)  160s
+  epoca 2: validacao simulada acerto 0.736  perda 0.5294 (acaso 0.6931)  296s
+  epoca 3: validacao simulada acerto 0.736  perda 0.5271 (acaso 0.6931)  451s
+  pares reais mesma chave (Z408xZ408, Z340xZ340): logit medio +0.42, fracao classificada 'mesma' 0.614
+  pares reais chave diferente (Z408xZ340): logit medio -0.98, fracao classificada 'mesma' 0.155
+  AUC nos pares reais: 0.810
+
+  Z13xZ32: logit +0.271 -> razao de verossimilhanca exp(logit) = 1.31
+  checagem empirica (simulados com logit em +0.02..+0.52): mesma 13361, diferente 10265 -> razao 1.30
+  percentil do Z13xZ32 entre simulados 'chave diferente': 0.8225; entre 'mesma chave': 0.3594

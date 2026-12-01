@@ -1,0 +1,45 @@
+name: New test (pre-registration)
+description: Propose a hypothesis and fix the test before running it.
+title: "[test] "
+labels: ["new test"]
+body:
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Hypothesis
+      description: What do you think is true, in one or two sentences?
+    validations:
+      required: true
+  - type: textarea
+    id: statistic
+    attributes:
+      label: Statistic
+      description: The exact number you will compute, and from which data.
+    validations:
+      required: true
+  - type: textarea
+    id: null
+    attributes:
+      label: Null model
+      description: A procedure that produces the same statistic under "nothing going on" (rotations, shuffles, simulated ciphers, decoy lists...).
+    validations:
+      required: true
+  - type: textarea
+    id: threshold
+    attributes:
+      label: Decision rule
+      description: What result counts as support, and how you correct for the number of variants you will try.
+    validations:
+      required: true
+  - type: textarea
+    id: looked
+    attributes:
+      label: What you have already looked at
+      description: Be honest. Have you seen any candidate scores or plots for this question?
+    validations:
+      required: true
+  - type: textarea
+    id: deviations
+    attributes:
+      label: Deviations (fill in later)
+      description: Anything you changed after seeing results.

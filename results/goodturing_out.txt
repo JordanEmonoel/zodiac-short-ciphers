@@ -1,0 +1,51 @@
+=== Parte 1: estimadores de Good-Turing / Chao1 ===
+cifra    n   d  f1  f2  cobertura   Chao1 Chao1 corrigido  perfil
+Z13     13   8   4   3       0.69    10.7             9.5  [3, 2, 2, 2, 1, 1, 1, 1]
+Z32     32  29  26   3       0.19   141.7           110.2  maior classe 2
+Z408   408  54   1   0       1.00    54.0            54.0  maior classe 16
+Z340   340  63   1   8       1.00    63.1            63.0  maior classe 24
+
+=== Parte 2: calibracao em janelas das cifras resolvidas (chave real: Z408 54, Z340 63) ===
+cifra    n  janelas | Chao1 corrigido p5/p50/p95 |       distintos p5/p50/p95 | Chao1c >= 26
+Z408    13      396 |     23.0     39.5     91.0 |       11       12       13 |          88%
+Z408    32      377 |     43.4     90.2    248.5 |       24       27       31 |         100%
+Z340    13      328 |     23.0     91.0     91.0 |       11       13       13 |          93%
+Z340    32      309 |     44.1     83.2    248.5 |       23       27       30 |         100%
+
+=== Parte 3: verossimilhanca do tamanho da chave K (homofonica, 2400000 amostras por K) ===
+
+--- modelo normal ---
+  K |   Z13 perfil      Z13 d=8 |   Z32 perfil     Z32 d=29
+ 26 |      7.65e-2      1.65e-1 |       0.00e0       0.00e0
+ 32 |      8.47e-3      1.74e-2 |       0.00e0       0.00e0
+ 38 |      1.14e-3      2.44e-3 |      1.20e-4      1.33e-4
+ 44 |      3.76e-4      7.49e-4 |      1.34e-2      1.47e-2
+ 50 |      1.88e-4      3.79e-4 |      6.06e-2      6.79e-2
+ 54 |      1.12e-4      2.34e-4 |      9.26e-2      1.05e-1
+ 56 |      7.42e-5      1.68e-4 |      1.10e-1      1.23e-1
+ 62 |      5.12e-5      1.04e-4 |      1.43e-1      1.62e-1
+ 63 |      3.87e-5      9.17e-5 |      1.50e-1      1.68e-1
+ 68 |      2.67e-5      5.29e-5 |      1.67e-1      1.86e-1
+ 74 |      1.21e-5      3.25e-5 |      1.75e-1      1.97e-1
+ 80 |      1.29e-5      3.17e-5 |      1.80e-1      2.01e-1
+ 86 |      5.00e-6      1.38e-5 |      1.79e-1      2.00e-1
+Z13: K mais provavel 26, mediana 27, 90% em [26, 35]; P(K=26 simples) 0.319, P(K<=40) 0.979, P(50-65) 0.006; BF pequena(26-40)/estilo Zodiaco(50-65) = 182.9
+Z32: K mais provavel 81, mediana 72, 90% em [51, 89]; P(K=26 simples) 0.000, P(K<=40) 0.000, P(50-65) 0.286; BF pequena(26-40)/estilo Zodiaco(50-65) = 0.0
+
+--- modelo preguicoso ---
+  K |   Z13 perfil      Z13 d=8 |   Z32 perfil     Z32 d=29
+ 26 |      7.65e-2      1.65e-1 |       0.00e0       0.00e0
+ 32 |      2.91e-2      6.16e-2 |       0.00e0       0.00e0
+ 38 |      2.10e-2      4.47e-2 |      6.88e-5      7.54e-5
+ 44 |      1.96e-2      4.15e-2 |      6.80e-3      7.44e-3
+ 50 |      1.89e-2      4.03e-2 |      3.04e-2      3.40e-2
+ 54 |      1.85e-2      3.95e-2 |      4.66e-2      5.30e-2
+ 56 |      1.83e-2      3.90e-2 |      5.53e-2      6.18e-2
+ 62 |      1.79e-2      3.82e-2 |      7.16e-2      8.08e-2
+ 63 |      1.78e-2      3.79e-2 |      7.48e-2      8.37e-2
+ 68 |      1.74e-2      3.74e-2 |      8.36e-2      9.34e-2
+ 74 |      1.71e-2      3.70e-2 |      8.76e-2      9.88e-2
+ 80 |      1.70e-2      3.68e-2 |      8.99e-2      1.01e-1
+ 86 |      1.72e-2      3.68e-2 |      8.96e-2      1.00e-1
+Z13: K mais provavel 26, mediana 51, 90% em [26, 86]; P(K=26 simples) 0.055, P(K<=40) 0.358, P(50-65) 0.208; BF pequena(26-40)/estilo Zodiaco(50-65) = 1.8
+Z32: K mais provavel 81, mediana 72, 90% em [51, 89]; P(K=26 simples) 0.000, P(K<=40) 0.000, P(50-65) 0.286; BF pequena(26-40)/estilo Zodiaco(50-65) = 0.0

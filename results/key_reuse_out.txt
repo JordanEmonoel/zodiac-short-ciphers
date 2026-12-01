@@ -1,0 +1,17 @@
+simbolos na chave do Z408: 54, do Z340: 63, em comum: 47
+mesma letra nas duas chaves: 5 de 47
+  D=N  N=E  P=I  k=I  l=A
+  diferentes: #:L/T  %:L/T  (:N/T  ):H/W  +:E/H  /:K/U  5:T/V  6:E/D  7:S/L  8:A/P  9:I/N  @:S/U  A:W/D  B:L/E  E:E/R  F:S/F  G:A/T  H:T/I  J:F/S  K:S/A  L:T/G  M:H/O  O:N/A  R:G/O  S:A/D  T:O/R  U:I/S  V:B/O  W:E/W  X:O/R  Y:U/N  Z:E/R  ^:N/O  _:Y/B  c:V/E  d:O/L  f:D/B  j:X/P  p:E/C  q:M/U  t:R/L  z:D/A
+
+acaso: media 2.90, p95 6, p99 7, max 12
+p-valor (acaso >= 5): 0.16042
+
+Z32: C9J|#Ok[AMf8?ORTGX6FDVj%HCELzPW9
+  chave Z408: .IF.LNI.WHDA.NGOAOESNBXLT.ETDIEI   (27/32 simbolos cobertos)
+  chave Z340: YNSETAI.DOBP.AORTRDFNOPTIYRGAIWN   (30/32 simbolos cobertos)
+  so onde as duas chaves concordam: ......I.............N........I..
+
+Z13: AENz0K0M0[NAM
+  chave Z408: WEED.S.H..EWH   (9/13 simbolos cobertos)
+  chave Z340: DREA.A.O..EDO   (9/13 simbolos cobertos)
+  so onde as duas chaves concordam: ..E.......E..

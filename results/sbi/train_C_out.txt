@@ -1,0 +1,12 @@
+sbi/trainC.bin: 403,216 pares balanceados (201,608 por classe); validacao simulada 40,321; dispositivo cuda
+  epoca 1: validacao simulada acerto 0.667  perda 0.6102 (acaso 0.6931)  28s
+  epoca 2: validacao simulada acerto 0.680  perda 0.5965 (acaso 0.6931)  59s
+  epoca 3: validacao simulada acerto 0.682  perda 0.5925 (acaso 0.6931)  85s
+  epoca 4: validacao simulada acerto 0.683  perda 0.5922 (acaso 0.6931)  111s
+  pares reais mesma chave (Z408xZ408, Z340xZ340): logit medio +1.04, fracao classificada 'mesma' 0.831
+  pares reais chave diferente (Z408xZ340): logit medio -0.17, fracao classificada 'mesma' 0.397
+  AUC nos pares reais: 0.799
+
+  Z13xZ32: logit -0.055 -> razao de verossimilhanca exp(logit) = 0.95
+  checagem empirica (simulados com logit em -0.30..+0.20): mesma 3277, diferente 3483 -> razao 0.94
+  percentil do Z13xZ32 entre simulados 'chave diferente': 0.6832; entre 'mesma chave': 0.3187

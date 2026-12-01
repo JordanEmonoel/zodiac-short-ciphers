@@ -1,0 +1,11 @@
+Z13 x Z32: simbolos em comum O=5, pares vizinhos em comum S=3: [('A', 'M'), ('E', 'z'), ('[', 'A')]
+
+                        media O  media S   P(O>=5)   P(S>=3)  P(ambos)
+mesma chave                6.11     0.73    0.8247    0.0557    0.0552
+chave diferente            4.77     0.22    0.5650    0.0015    0.0014
+fator de Bayes (mesma/diferente) usando S: 38.2  (0.0557 / 0.0015)
+fator de Bayes (mesma/diferente) usando O e S: 40.8  (0.0552 / 0.0014)
+
+permutacao (mesmos simbolos, ordem ao acaso): media S 0.32, P(S>=3) = 0.0026
+Z13: simbolos que nao existem no Z408 nem no Z340: ['0', '[']
+Z32: simbolos que nao existem no Z408 nem no Z340: ['?', '[']

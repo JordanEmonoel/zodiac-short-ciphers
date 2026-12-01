@@ -1,0 +1,5 @@
+=== peso de frase: uniforme ===
+T1 4 rad / 5 pol: prior 0.0300% -> posterior 0.0105%; fator de Bayes 0.35 (-1.52 bits); fracao do prior com fator >= isso: 0.564; ponto 37.675, -122.503 (4.6 mi de Ingleside)
+T2 <=1 mi de Ingleside: nenhum significado cai ali
+T2 <=3 mi de Ingleside: prior 0.260%; fator de Bayes 0.41 (-1.28 bits); giros com fator >= : p = 0.610 (304 giros validos)
+T3 dentro de SF: prior 0.320%; fator de Bayes 0.16 (-2.68 bits); giros com fator >= : p = 0.936 (359 giros validos)
